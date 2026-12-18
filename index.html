@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ركن الورد</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a class="logo" href="#home">ركن الورد</a>
+      <ul>
+        <li><a href="#home">الرئيسية</a></li>
+        <li><a href="#about">من نحن</a></li>
+        <li><a href="#contact">تواصل معنا</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section id="home" class="hero">
+      <img src="images/hero.jpg" alt="بوكيه ورد طبيعي منسق يدوياً">
+      <div>
+        <h1>بوكيهات ورد طبيعية لكل مناسبة</h1>
+        <p>تنسيق يومي وتوصيل سريع داخل المدينة.</p>
+        <label for="packageSelect">اختر باقة:</label>
+        <select id="packageSelect">
+          <option value="25">صباح الخير - 25$</option>
+          <option value="45">مناسبات - 45$</option>
+          <option value="70">ملكية - 70$</option>
+        </select>
+        <p id="priceOutput">السعر التقريبي: 25$</p>
+      </div>
+    </section>
+    <section id="about" class="card">
+      <h2>من نحن</h2>
+      <p>رسالتنا تقديم أزهار طازجة وبوكيهات أنيقة للهدايا والمناسبات.</p>
+      <img src="images/bouquet.jpg" alt="تشكيلة باقات ورد في المحل">
+      <table>
+        <tr><th>الباقة</th><th>المحتوى</th><th>السعر</th></tr>
+        <tr><td>صباح الخير</td><td>جوري + أوراق خضراء</td><td>25$</td></tr>
+        <tr><td>مناسبات</td><td>توليب + تغليف فاخر</td><td>45$</td></tr>
+        <tr><td>ملكية</td><td>بوكيه كبير + بطاقة</td><td>70$</td></tr>
+      </table>
+    </section>
+    <section id="contact" class="card">
+      <h2>تواصل معنا</h2>
+      <p>العنوان: الشارع الرئيسي | الهاتف: 0000-000-000</p>
+      <form id="contactForm">
+        <label for="name">الاسم</label><input id="name" type="text" required>
+        <label for="email">البريد</label><input id="email" type="email" required>
+        <label for="subject">الموضوع</label><input id="subject" type="text" required>
+        <label for="message">الرسالة</label><textarea id="message" rows="2" required></textarea>
+        <button type="submit">إرسال</button>
+      </form>
+      <p id="formStatus"></p>
+    </section>
+  </main>
+  <footer><p>© 2026 ركن الورد</p></footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
